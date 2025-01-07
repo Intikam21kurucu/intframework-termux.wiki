@@ -4,10 +4,11 @@
    
    # git clone
  
-     `git clone https://github.com/Intikam21kurucu/Sylph-intframework`
+> `git clone https://github.com/Intikam21kurucu/Sylph-intframework`
+ 
    **Output**:
-     ```
-
+ 
+````
 ┌───T─I─M─E───┐┌───D─A─T─E────>
 ┌─[ 05:26 PM ]──[ Tue Jan 07 ]
 ├─[~/Sylph-intframework/Sylph-intframework]
@@ -17,16 +18,16 @@ remote: Counting objects: 100% (307/307), done.
 remote: Compressing objects: 100% (243/243), done.
 remote: Total 1878 (delta 170), reused 43 (delta 43), pack-reused 1571 (from 3)
 Receiving objects: 100% (1878/1878), 1.34 MiB | 83.00 KiB/s, done.
-
-     ```
-    
+````    
    # now you can run
-     `cd Sylph-intframework`
-     `python3 sylph.py`
- 
-    **Output**:
-       
-      ````
+     
+`cd Sylph-intframework`
+    
+`python3 sylph.py`
+        
+**Output** :  
+   
+````
 ┌───T─I─M─E───┐┌───D─A─T─E────>
 ┌─[ 05:26 PM ]──[ Tue Jan 07 ]
 ├─[~/Sylph-intframework/Sylph-intframework]
@@ -51,15 +52,17 @@ please export INTFRAMEWORK_PATH and run this script
 ┌─[ 05:28 PM ]──[ Tue Jan 07 ]
 ├─[~/Sylph-intframework/Sylph-intframework]
 └─>intikam21[~]:#
-      ````
+````
  
  ## Added new modules > Run intconsole
+ 
   # run intconsole
     
-   `rlwrap intconsole` or `rlwrap intconsole -q' i prefer 'rlwrap intconsole -q'
-    **Output**:
+`rlwrap intconsole` or `rlwrap intconsole -q` i prefer 'rlwrap intconsole -q`
+     
+**Output** :
       
-     ```
+````
  ┌───T─I─M─E───┐┌───D─A─T─E────>
 ┌─[ 05:32 PM ]──[ Tue Jan 07 ]
 ├─[~]
@@ -69,11 +72,12 @@ user mod activated
 sh: /data/data/com.termux/files/usr/opt/intframework: can't execute: Is a directory
 WARNING: Could not retrieve the OS's nameserver !
 int4 > search
-     ```
+````
      _its ok now you can run exploits_
  
  ## Example Usage Module:
-   ```
+ 
+```
 int4 >use intframework::modules::exploits::multi::upnp::Upnp-Exploiter::exploit
 not rooted
 Module exploit selected.
@@ -97,4 +101,4 @@ Types: lan/target
 IP is only needed is using type target
 scan ip range using *
 int4 module(modules/exploits/multi/upnp/Upnp-Exploiter/exploit) >run <xxx.xxx.xxx>
-   ```
+````
