@@ -73,7 +73,8 @@ sh: /data/data/com.termux/files/usr/opt/intframework: can't execute: Is a direct
 WARNING: Could not retrieve the OS's nameserver !
 int4 > search
 ````
-     _its ok now you can run exploits_
+       
+_its ok now you can run exploits_
  
  ## Example Usage Module:
  
