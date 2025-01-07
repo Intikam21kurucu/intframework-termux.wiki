@@ -6,7 +6,7 @@
  
      `git clone https://github.com/Intikam21kurucu/Sylph-intframework`
    **Output**:
-     ```
+     ````
 ┌───T─I─M─E───┐┌───D─A─T─E────>
 ┌─[ 05:26 PM ]──[ Tue Jan 07 ]
 ├─[~/Sylph-intframework/Sylph-intframework]
@@ -16,7 +16,7 @@ remote: Counting objects: 100% (307/307), done.
 remote: Compressing objects: 100% (243/243), done.
 remote: Total 1878 (delta 170), reused 43 (delta 43), pack-reused 1571 (from 3)
 Receiving objects: 100% (1878/1878), 1.34 MiB | 83.00 KiB/s, done.
-     ```
+     ````
     
    # now you can run
      `cd Sylph-intframework`
@@ -24,7 +24,7 @@ Receiving objects: 100% (1878/1878), 1.34 MiB | 83.00 KiB/s, done.
  
     **Output**:
        
-      ```
+      ````
 ┌───T─I─M─E───┐┌───D─A─T─E────>
 ┌─[ 05:26 PM ]──[ Tue Jan 07 ]
 ├─[~/Sylph-intframework/Sylph-intframework]
@@ -49,7 +49,7 @@ please export INTFRAMEWORK_PATH and run this script
 ┌─[ 05:28 PM ]──[ Tue Jan 07 ]
 ├─[~/Sylph-intframework/Sylph-intframework]
 └─>intikam21[~]:#
-      ```
+      ````
  
  ## Added new modules > Run intconsole
   # run intconsole
