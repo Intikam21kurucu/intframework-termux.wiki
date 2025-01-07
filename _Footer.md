@@ -58,7 +58,7 @@ please export INTFRAMEWORK_PATH and run this script
  
   # run intconsole
     
-`rlwrap intconsole` or `rlwrap intconsole -q` i prefer 'rlwrap intconsole -q`
+`rlwrap intconsole` or `rlwrap intconsole -q` i prefer `rlwrap intconsole -q`
      
 **Output** :
       
